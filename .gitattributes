@@ -1,0 +1,5 @@
+# Keep line endings fixed for the launchers on every platform.
+* text=auto
+*.cmd text eol=crlf
+*.command text eol=lf
+*.png binary

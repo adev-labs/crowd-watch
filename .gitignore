@@ -1,0 +1,17 @@
+# Market data cache (downloaded on first start)
+data/
+research/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
